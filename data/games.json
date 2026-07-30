@@ -1,0 +1,17 @@
+{
+  "games": [
+    {
+      "id": "demo-game-001",
+      "title": "Моя перша гра",
+      "description": "Демо-гра для тестування платформи. Завантажте свою гру через сторінку «Завантажити гру».",
+      "version": "1.0.0",
+      "platform": "windows",
+      "fileName": "demo-readme.txt",
+      "fileSize": 256,
+      "coverUrl": "/covers/default.svg",
+      "downloadCount": 0,
+      "createdAt": "2026-07-30T00:00:00.000Z",
+      "updatedAt": "2026-07-30T00:00:00.000Z"
+    }
+  ]
+}
